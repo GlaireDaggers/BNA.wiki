@@ -3,6 +3,7 @@
 [Loading & Applying Effects](https://github.com/KillaMaaki/BNA/wiki/Guide:-Loading-&-Applying-Effects)  
 [Loading Textures](https://github.com/KillaMaaki/BNA/wiki/Guide:-Loading-textures)  
 [Creating vertex & index buffers and drawing geometry](https://github.com/KillaMaaki/BNA/wiki/Guide:-Creating-vertex-index-buffers-and-drawing-geometry)  
+[Using render buffers](https://github.com/KillaMaaki/BNA/wiki/Guide:-Using-render-buffers)  
 [Playing sound effects & music](https://github.com/KillaMaaki/BNA/wiki/Guide:-Playing-sound-effects-&-music)  
 [Routing sound through buses & applying filters](https://github.com/KillaMaaki/BNA/wiki/Guide:-Routing-sound-through-buses-&-applying-filters)  
 
