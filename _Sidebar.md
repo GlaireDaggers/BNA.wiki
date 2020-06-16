@@ -1,5 +1,6 @@
 ### Guides
 [Getting Started](https://github.com/KillaMaaki/BNA/wiki/Getting-Started)  
+[Drawing Sprites](https://github.com/KillaMaaki/BNA/wiki/Guide:-Drawing-sprites)  
 [Loading & Applying Effects](https://github.com/KillaMaaki/BNA/wiki/Guide:-Loading-&-Applying-Effects)  
 [Loading Textures](https://github.com/KillaMaaki/BNA/wiki/Guide:-Loading-textures)  
 [Creating vertex & index buffers and drawing geometry](https://github.com/KillaMaaki/BNA/wiki/Guide:-Creating-vertex-index-buffers-and-drawing-geometry)  
