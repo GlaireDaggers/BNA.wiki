@@ -20,7 +20,7 @@ And then play it, getting a handle to the new playing instance:
 let sfxHandle = Audio.Play( mySoundEffect ); // or Play3D
 ```
 
-You can also construct a Song, which wraps two different SoundEffects: the first sound effect is optional and is a non-looping intro portion to play. The second sound effect is required, and is a looping portion to be "stitched" onto the looping portion and repeats forever afterwards.
+You can also construct a Song, which wraps two different SoundEffects: the first sound effect is optional and is a non-looping intro portion to play. The second sound effect is required, and is a looping portion to be "stitched" onto the intro portion and repeats forever afterwards.
 
 ```
 let song = Song(myIntroSoundEffect, myLoopSoundEffect);
