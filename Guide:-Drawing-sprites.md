@@ -14,7 +14,7 @@ Now you can being drawing sprites:
 SpriteBatch.Draw(spriteTexture, Vec2(0, 0), Color.White);
 ```
 
-There's many overloads you can use as well, which will let you draw to arbitrary rectangles on the screen, draw from arbitrary source rectangles in the texture, rotate the sprite, etc. Check the SpriteBatch class guide for more details.
+There's many overloads you can use as well, which will let you draw to arbitrary rectangles on the screen, draw from arbitrary source rectangles in the texture, rotate the sprite, etc. Check the [SpriteBatch class guide](https://github.com/KillaMaaki/BNA/wiki/SpriteBatch-class-reference) for more details.
 
 Then you just call End to end the batch and submit them to be drawn:
 
